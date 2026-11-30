@@ -113,8 +113,8 @@
 	<meta property="og:type" content="website">
 
 	<meta itemprop="name" content="My New Hugo Project">
-	<meta itemprop="datePublished" content="2026-11-30T13:21:16+01:00">
-	<meta itemprop="dateModified" content="2026-11-30T13:21:16+01:00">
+	<meta itemprop="datePublished" content="2026-11-30T15:46:49+01:00">
+	<meta itemprop="dateModified" content="2026-11-30T15:46:49+01:00">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="My New Hugo Project">
 
@@ -157,53 +157,111 @@
   </header>
 
 <main class="pb7" role="main">
+<style>
+   
+  .hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #f4f4f5;
+    margin-bottom: 3rem;
+    border-radius: 8px;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #111;
+  }
+  .hero p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+  .article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+  .article-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background: #fff;
+    transition: transform 0.2s;
+  }
+  .article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  }
+  .article-card h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+  }
+  .article-card h2 a {
+    color: #111;
+    text-decoration: none;
+  }
+  .article-card h2 a:hover {
+    color: #0070f3;
+  }
+  .article-date {
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+  .article-summary {
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  .read-more {
+    display: inline-block;
+    font-weight: bold;
+    color: #0070f3;
+    text-decoration: none;
+  }
+</style>
 
-  
-  
-  
-  
-  
+<div class="hero">
+  <h1>Welcome to My News Site</h1>
+  <p>Your trusted source for the latest breaking news and updates.</p>
+</div>
 
+<h2 style="text-align: center; margin-bottom: 2rem;">Latest Articles</h2>
+
+<div class="article-grid">
   
-    <div class="pa3 pa4-ns w-100 w-70-ns center">
-      
-
-      <section class="w-100 mw8">
-        
-        
-          <div class="w-100 mb4 relative">
-            
-
-<article class="bb b--black-10">
-  <div class="db pv4 ph3 ph0-l dark-gray no-underline">
-    <div class="flex-column flex-row-ns flex">
-      
-      <div class="blah w-100">
-        
-          <time class="f6 db" datetime="2026-11-30T13:21:16+01:00">November 30, 2026</time>
-        
-        <h1 class="f3 fw1 athelas mt0 lh-title">
-          <a href="/posts/my-first-post/" class="color-inherit dim link">
-            My First Post
-            </a>
-        </h1>
-        <div class="f6 f5-l lh-copy nested-copy-line-height nested-links">
-          
-        </div>
-        <a href="/posts/my-first-post/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
-      </div>
+  
+    <div class="article-card">
+      <div class="article-date">Nov 30, 2026</div>
+      <h2><a href="/posts/world-news/">Breaking News: world-news</a></h2>
+      <p class="article-summary"></p>
+      <a href="/posts/world-news/" class="read-more">Read more →</a>
     </div>
-  </div>
-</article>
-
-          </div>
-        
-      </section>
-
-      
-
+  
+    <div class="article-card">
+      <div class="article-date">Nov 30, 2026</div>
+      <h2><a href="/posts/business-update/">Breaking News: business-update</a></h2>
+      <p class="article-summary"></p>
+      <a href="/posts/business-update/" class="read-more">Read more →</a>
     </div>
   
+    <div class="article-card">
+      <div class="article-date">Nov 30, 2026</div>
+      <h2><a href="/posts/tech-news/">Breaking News: tech-news</a></h2>
+      <p class="article-summary"></p>
+      <a href="/posts/tech-news/" class="read-more">Read more →</a>
+    </div>
+  
+    <div class="article-card">
+      <div class="article-date">Nov 30, 2026</div>
+      <h2><a href="/posts/my-first-post/">Breaking News: my-first-post</a></h2>
+      <p class="article-summary"></p>
+      <a href="/posts/my-first-post/" class="read-more">Read more →</a>
+    </div>
+  
+</div>
 </main><footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
   <div class="flex flex-wrap justify-between">
   <a class="f4 fw4 hover-white white-70 dib pv2 ph3 no-underline" href="http://localhost:1313/" >

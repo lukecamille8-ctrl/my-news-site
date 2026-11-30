@@ -1,0 +1,86 @@
+{{ define "main" }}
+<style>
+  /* Custom News Homepage Styles */
+  .hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #f4f4f5;
+    margin-bottom: 3rem;
+    border-radius: 8px;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #111;
+  }
+  .hero p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+  .article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+  .article-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background: #fff;
+    transition: transform 0.2s;
+  }
+  .article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  }
+  .article-card h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+  }
+  .article-card h2 a {
+    color: #111;
+    text-decoration: none;
+  }
+  .article-card h2 a:hover {
+    color: #0070f3;
+  }
+  .article-date {
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+  .article-summary {
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  .read-more {
+    display: inline-block;
+    font-weight: bold;
+    color: #0070f3;
+    text-decoration: none;
+  }
+</style>
+
+<div class="hero">
+  <h1>Welcome to My News Site</h1>
+  <p>Your trusted source for the latest breaking news and updates.</p>
+</div>
+
+<h2 style="text-align: center; margin-bottom: 2rem;">Latest Articles</h2>
+
+<div class="article-grid">
+  <!-- This Hugo loop pulls your latest 6 posts -->
+  {{ range first 6 .Site.RegularPages }}
+    <div class="article-card">
+      <div class="article-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="article-summary">{{ .Summary }}</p>
+      <a href="{{ .RelPermalink }}" class="read-more">Read more →</a>
+    </div>
+  {{ end }}
+</div>
+{{ end }}
